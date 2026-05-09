@@ -1,2 +1,2 @@
 # college-project
-this is my first githut project
+This is my first githut project
